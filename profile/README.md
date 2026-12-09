@@ -19,4 +19,15 @@
 - 🌍 **For everyone.** Type in any language, including Malayalam.
 - 🔒 **Private by default.** Your pages are yours only.
 
+### A first look
+
+The new Folva website (work in progress):
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./screens/landing-dark.webp">
+    <img src="./screens/landing-light.webp" alt="The Folva website: the headline &quot;Write it fast. Folva finds its place.&quot;, a sign-in card, three steps, and feature cards" width="900">
+  </picture>
+</p>
+
 **Status:** in development. Coming soon to Android, iPhone and the web.
