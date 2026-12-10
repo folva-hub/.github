@@ -18,17 +18,18 @@
 - ✈️ **Works offline.** No signal? Keep writing. It syncs when you're back online.
 - 🌍 **For everyone.** Type in any language, including Malayalam.
 - 🔒 **Private by default.** Your pages are yours only.
-- 👋 **Try it without an account.** Notes stay on your device until you sign up.
+- 👋 **Try it without an account.** Your notes stay on your device.
 - 🔎 **Search everything.** Titles and text, in any language.
+- 📥 **Inbox and Today.** Jot a note now, put it on a page later. Today shows every to-do with a date.
 
 ### Smart, and it stays on your phone
 
 Folva learns how you sort your notes, right on your device. Nothing is sent to a server, and it works offline.
 
-- 🧭 **Finds the page** *(coming soon)*. Write "train tickets for Friday" and Folva suggests *Trip plans*. It learns from every note you file.
-- ✅ **Spots to-dos** *(coming soon)*. "Call Anu on Friday" becomes a to-do, due Friday. It reads നാളെ and *naale* too.
+- 🧭 **Finds the page** *(ready now)*. Write "train tickets for Friday" and Folva suggests *Trip plans*. It learns from every note you file.
+- ✅ **Spots to-dos** *(ready now)*. "Call Anu on Friday" becomes a to-do, due Friday. It reads നാളെ and *naale* too.
 - 🔎 **Search in Manglish** *(ready now)*. Type *thanuppu* and find തണുപ്പ്. Type പഴം and find *pazham*.
-- 🗂️ **Tidies the Inbox** *(coming soon)*. Loose notes that belong together? Folva suggests a page for them.
+- 🗂️ **Tidies the Inbox** *(ready now)*. Loose notes that belong together? Folva suggests a page for them.
 
 ### A first look
 
@@ -37,7 +38,7 @@ The new Folva website (work in progress):
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./screens/landing-dark.webp">
-    <img src="./screens/landing-light.webp" alt="The Folva website: the headline &quot;Write it fast. Folva finds its place.&quot;, a sign-in card, three steps, and feature cards, and the smart features that are coming soon" width="900">
+    <img src="./screens/landing-light.webp" alt="The Folva website: the headline &quot;Write it fast. Folva finds its place.&quot;, a sign-in card, three steps, and feature cards, and the smart features" width="900">
   </picture>
 </p>
 
