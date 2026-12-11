@@ -30,6 +30,8 @@ Folva learns how you sort your notes, right on your device. Nothing is sent to a
 - ✅ **Spots to-dos** *(ready now)*. "Call Anu on Friday" becomes a to-do, due Friday. It reads നാളെ and *naale* too.
 - 🔎 **Search in Manglish** *(ready now)*. Type *thanuppu* and find തണുപ്പ്. Type പഴം and find *pazham*.
 - 🗂️ **Tidies the Inbox** *(ready now)*. Loose notes that belong together? Folva suggests a page for them.
+- ✍️ **Writes with you** *(ready now)*. Finish a line like "Call Anu tomorrow" and it becomes a to-do, due tomorrow. Word suggestions come from your own notes, in Manglish too.
+- 🔗 **Connects your pages** *(ready now)*. Each page shows related pages, suggests #tags, and names an untitled page for you.
 
 ### A first look
 
